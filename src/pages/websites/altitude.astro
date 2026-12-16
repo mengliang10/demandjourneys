@@ -1,0 +1,103 @@
+---
+const t = 'Altitude — Fly Over the Places You\'ll Fall For | 3D Travel Website Concept';
+const d = 'A scroll-driven 3D flight over procedural mountain landscapes: a cinematic homepage concept for aerial and expedition travel.';
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>{t}</title><meta name="description" content={d}/><meta name="theme-color" content="#1a1030"/>
+<meta property="og:type" content="website"/><meta property="og:title" content={t}/><meta property="og:description" content={d}/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300;1,9..144,400&display=swap" rel="stylesheet"/>
+<style is:global>
+:root{--ink:#fff;--mut:#c9d0e0;--acc:#ffd9a0;--glass:#0a1424c9;--line:#ffffff26;--serif:'Fraunces',Georgia,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(#f4c3a5,#4b2a63);color:var(--ink);font-family:Outfit,Arial,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+.back{position:fixed;z-index:40;left:16px;bottom:16px;padding:11px 14px;background:#0a1424e8;border:1px solid var(--line);color:#fff;font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;backdrop-filter:blur(12px);border-radius:99px}
+.top{position:fixed;z-index:30;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:24px clamp(20px,5vw,72px);text-shadow:0 1px 14px #0006;pointer-events:none}.top>*{pointer-events:auto}
+.brand{font-weight:700;letter-spacing:.34em;font-size:13px}.top nav{display:flex;gap:30px;align-items:center;font-size:12px;letter-spacing:.08em}.cta{border:1px solid #fff;padding:11px 18px;border-radius:99px;transition:.3s;background:#ffffff14;backdrop-filter:blur(8px)}.cta:hover{background:#fff;color:#142033;text-shadow:none}
+.hud{position:fixed;z-index:25;left:clamp(20px,5vw,72px);right:clamp(20px,5vw,72px);bottom:26px;display:flex;justify-content:space-between;align-items:end;font-size:10px;letter-spacing:.22em;text-transform:uppercase;pointer-events:none;text-shadow:0 1px 10px #0007}
+.hud b{display:block;font:400 1.5rem var(--serif);letter-spacing:0;text-transform:none;margin-top:6px}.hud .hr{text-align:right}
+.bar{position:fixed;z-index:25;right:clamp(14px,2.2vw,32px);top:50%;height:160px;width:2px;background:#ffffff40;transform:translateY(-50%)}.bar i{position:absolute;left:-3px;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 14px #fff;top:0}
+main{position:relative;z-index:2}
+.s{min-height:100svh;display:flex;align-items:center;padding:90px clamp(20px,7vw,110px);position:relative}
+.s.r{justify-content:flex-end}.s.c{justify-content:center;text-align:center}
+.in{max-width:560px;background:var(--glass);backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:26px;padding:clamp(26px,4vw,46px);box-shadow:0 30px 90px #0005;opacity:0;transform:translateY(46px) rotateX(8deg);transition:opacity 1s,transform 1.1s cubic-bezier(.2,.7,.2,1);transform-origin:50% 100%}
+.s.vis .in{opacity:1;transform:none}
+.kick{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--acc);display:block;margin-bottom:20px}
+h1,h2{font:300 clamp(2.8rem,6.4vw,5.6rem)/.98 var(--serif);letter-spacing:-.035em;margin:0 0 22px}h2{font-size:clamp(2.5rem,5vw,4.4rem)}h1 em,h2 em{color:var(--acc);font-weight:300}
+.in p{color:var(--mut);line-height:1.75;font-size:15px;margin:0 0 28px}.in p:last-child{margin:0}
+.meta{display:flex;gap:26px;padding-top:20px;border-top:1px solid var(--line);font-size:10px;letter-spacing:.18em;color:#fff}.meta span{display:block;color:var(--mut);margin-bottom:6px;font-size:9px}
+.btn{display:inline-block;background:var(--acc);color:#1a1030;padding:16px 26px;border-radius:99px;font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;transition:.3s}.btn:hover{transform:translateY(-3px)}
+.cue{position:absolute;left:50%;bottom:78px;translate:-50% 0;font-size:10px;letter-spacing:.24em;text-transform:uppercase;animation:cue 2s ease-in-out infinite}
+@keyframes cue{50%{translate:-50% 8px}}
+footer{position:relative;display:flex;justify-content:space-between;gap:20px;padding:26px clamp(20px,7vw,110px);background:#140d27;color:#c9d0e0;font-size:10px;letter-spacing:.16em;text-transform:uppercase}footer a{color:var(--acc)}
+@media(max-width:800px){.top nav a:not(.cta){display:none}.s,.s.r{justify-content:center}.s{padding:90px 20px}.hud .hr{display:none}.bar{display:none}.in{max-width:100%;padding:26px}.in h1{font-size:clamp(3.4rem,15vw,5.2rem)}.cue{bottom:70px}.meta{gap:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.in{transition:none;opacity:1;transform:none}.cue{animation:none}}
+</style>
+</head>
+<body>
+<a class="back" href="/websites/">← Websites / Portfolio</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header class="top"><a class="brand" href="/websites/altitude/">ALTITUDE</a><nav><a href="#c1">Landscapes</a><a href="#end">Flight plans</a><a class="cta" href="/#enquiry">Plan a flight</a></nav></header>
+<div class="hud"><div><span id="hn">01 / 04</span><b id="hc">Dolomites, Italy</b></div><div class="hr">ALT <span id="ha">3,120</span> M<br/><b id="hco">46.4°N 11.8°E</b></div></div>
+<div class="bar"><i id="hb"></i></div>
+<main>
+<section class="s" id="c0"><div class="in"><span class="kick">Altitude · Aerial journeys</span><h1>Fly over the places <em>you'll fall for.</em></h1><p>Scroll to take the controls. Four landscapes, four kinds of light, and the journeys we design to reach them.</p><a class="btn" href="#c1">Start the flight</a></div><span class="cue">Scroll to fly ↓</span></section>
+<section class="s r" id="c1"><div class="in"><span class="kick">02 — Atacama, Chile</span><h2>Where the sky <em>begins.</em></h2><p>Desert camps above 2,400 metres, among the clearest skies on Earth. Dusk lasts an hour and the stars never really leave.</p><div class="meta"><div><span>BEST SEASON</span>MAR—OCT</div><div><span>JOURNEY</span>8 NIGHTS</div></div></div></section>
+<section class="s" id="c2"><div class="in"><span class="kick">03 — Lofoten, Norway</span><h2>Chase the <em>green light.</em></h2><p>Fishing cabins under jagged peaks and a winter sky that moves. We time the stay to the aurora, not the other way round.</p><div class="meta"><div><span>BEST SEASON</span>SEP—MAR</div><div><span>JOURNEY</span>6 NIGHTS</div></div></div></section>
+<section class="s r" id="c3"><div class="in"><span class="kick">04 — Patagonia, Chile</span><h2>The last <em>golden hour.</em></h2><p>Granite towers, glacial lakes and lodges at the end of the road. The kind of light you plan a whole trip around.</p><div class="meta"><div><span>BEST SEASON</span>NOV—MAR</div><div><span>JOURNEY</span>10 NIGHTS</div></div></div></section>
+<section class="s c" id="end"><div class="in"><span class="kick">Your flight plan</span><h2>Designed by hand, <em>flown your way.</em></h2><p>Tell us where the light is best for you and we will build the route, the stays and the quiet moments between them.</p><a class="btn" href="/#enquiry">Plan my journey</a></div></section>
+</main>
+<footer><span>Altitude · Homepage concept 04</span><span>Independent concept by <a href="/websites/">Demand Journeys</a></span></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script is:inline>
+(function(){
+var $=function(i){return document.getElementById(i)},ok=false;
+var CH=[['Dolomites, Italy','46.4°N 11.8°E'],['Atacama, Chile','23.6°S 68.2°W'],['Lofoten, Norway','68.2°N 13.6°E'],['Patagonia, Chile','50.9°S 73.0°W']];
+var sections=document.querySelectorAll('.s'),io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('vis',e.isIntersecting)})},{threshold:.35});sections.forEach(function(s){io.observe(s)});
+try{
+var T=window.THREE,cv=$('gl'),mobile=innerWidth<700,R=new T.WebGLRenderer({canvas:cv,antialias:!mobile,alpha:true});
+R.setPixelRatio(Math.min(devicePixelRatio,mobile?1.5:2));
+var S=new T.Scene(),C=new T.PerspectiveCamera(60,1,.1,520);C.position.set(0,55,170);
+var colors=[['#f4c3a5','#efc9b6','#fff1d6','#ffd9b0',0],['#4b2a63','#8a4a6a','#ff9a5a','#ff8a5c',.35],['#040d18','#0b2233','#9dffcf','#4fe3b0',1],['#f0bf72','#ecc28d','#ffe9b0','#ffc46b',0]];
+var L=420,W=260;
+function terrain(x,z,mode){
+ var ridge=Math.exp(-Math.pow((x-70*Math.sin(z*.012))/22,2))*88+Math.exp(-Math.pow((x+80*Math.cos(z*.009))/25,2))*60;
+ var waves=mode===1?Math.sin(x*.017+z*.008)*12+Math.sin(x*.006)*18:Math.sin(x*.021+z*.007)*9+Math.sin(x*.11+z*.08)*3;
+ var fjord=mode===2?Math.abs(Math.sin(x*.013+z*.006))*30:0;
+ return mode===1?waves+ridge*.25:mode===2?waves+ridge*.65+fjord: waves+ridge;
+}
+var geo=new T.PlaneGeometry(L,W,180,120);geo.rotateX(-Math.PI/2);
+var pos=geo.attributes.position,col=new Float32Array(pos.count*3),low=new T.Color(0x35505a),mid=new T.Color(0x8a7568),high=new T.Color(0xf1f3f6),tmp=new T.Color();
+for(var i=0;i<pos.count;i++){var x=pos.getX(i),z=pos.getZ(i),y=terrain(x,z,0);pos.setY(i,y);var k=Math.max(0,Math.min(1,(y+4)/34));if(k<.45)tmp.copy(low).lerp(mid,k/.45);else tmp.copy(mid).lerp(high,(k-.45)/.55);col[i*3]=tmp.r;col[i*3+1]=tmp.g;col[i*3+2]=tmp.b}
+geo.setAttribute('color',new T.BufferAttribute(col,3));geo.computeVertexNormals();
+var mat=new T.MeshLambertMaterial({vertexColors:true,flatShading:true,side:T.DoubleSide}),land=new T.Mesh(geo,mat);S.add(land);
+var sky=new T.Color(0xf4c3a5);S.background=sky;S.fog=new T.Fog(0xefc9b6,65,280);
+var hemi=new T.HemisphereLight(0xffffff,0x44485a,.85),sun=new T.DirectionalLight(0xffd9b0,.95);sun.position.set(-40,50,-60);S.add(hemi,sun);
+var orb=new T.Mesh(new T.SphereGeometry(13,32,32),new T.MeshBasicMaterial({color:0xfff1d6,fog:false}));S.add(orb);
+var starPos=new Float32Array(1800);for(var j=0;j<1800;j+=3){var u=Math.random()*.9+.1,a=Math.random()*6.283,r=Math.sqrt(1-u*u),m=300;starPos[j]=r*Math.cos(a)*m;starPos[j+1]=u*m;starPos[j+2]=r*Math.sin(a)*m}
+var sg=new T.BufferGeometry();sg.setAttribute('position',new T.BufferAttribute(starPos,3));var stars=new T.Points(sg,new T.PointsMaterial({color:0xffffff,size:1.6,transparent:true,opacity:0,fog:false}));S.add(stars);
+var rings=[0,1,2,3].map(function(){var m=new T.Mesh(new T.TorusGeometry(7,.14,10,64),new T.MeshBasicMaterial({color:0xffe2b0,fog:false}));S.add(m);return m});
+var z0=L/2-20,z1=-L/2+30,zt=function(p){return z0+(z1-z0)*p},p=0,last=-1,red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function updateScroll(){var max=document.documentElement.scrollHeight-innerHeight;p=max>0?Math.min(1,Math.max(0,scrollY/max)):0}updateScroll();addEventListener('scroll',updateScroll,{passive:true});
+function resize(){R.setSize(innerWidth,innerHeight,false);C.aspect=innerWidth/innerHeight;C.updateProjectionMatrix()}resize();addEventListener('resize',resize);
+var clk=new T.Clock();
+(function loop(){requestAnimationFrame(loop);var t=clk.getElapsedTime(),f=p*4,ci=Math.min(Math.floor(f),3),j=Math.min(ci+1,3),e=T.MathUtils.smoothstep(f-ci,0,1),A=colors[ci],B=colors[j];
+var sky=new T.Color(A[0]).lerp(new T.Color(B[0]),e),fog=new T.Color(A[1]).lerp(new T.Color(B[1]),e),sunC=new T.Color(A[2]).lerp(new T.Color(B[2]),e),landC=new T.Color(A[3]).lerp(new T.Color(B[3]),e),st=A[4]+(B[4]-A[4])*e;
+S.background.copy(sky);S.fog.color.copy(fog);hemi.color.copy(sky).lerp(new T.Color(0xffffff),.5);hemi.intensity=.85-st*.5;sun.color.copy(landC);sun.intensity=.95-st*.45;orb.material.color.copy(sunC);stars.material.opacity=st*.9;mat.color.copy(landC);
+var z=zt(p),px=Math.sin(t*.04)*8,py=terrain(px,z,ci)+36+Math.sin(t*.6)*(red?0:2.5),zl=z-20;
+C.position.set(px+mx*0,py,z);C.lookAt(px,py-2.5,zl);C.rotation.z=0;
+orb.position.set(px+30,28+st*10,z-190);sun.position.set(px-40,50,z-60);stars.position.set(px,0,z);rings.forEach(function(m,k){m.position.set(px,48,z-150-k*15);m.rotation.z=t*.3+k});
+R.render(S,C);
+if(ci!==last){last=ci;$('hn').textContent='0'+(ci+1)+' / 04';$('hc').textContent=CH[ci][0];$('hco').textContent=CH[ci][1]}
+$('ha').textContent=Math.round((py+2)*160+1800).toLocaleString('en-US');$('hb').style.top=(p*152)+'px';
+})();
+ok=true;
+}catch(err){console.warn(err)}
+if(!ok)document.documentElement.classList.add('nogl');
+})();
+</script>
+</body>
+</html>
