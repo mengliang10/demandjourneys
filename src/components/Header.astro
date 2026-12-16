@@ -3,20 +3,20 @@ import '../styles/navigation.css';
 const {home=false,current=""}=Astro.props;
 const wordmark = '/identity/wordmark-' + (home ? 'white' : 'forest');
 ---
-  <header class="site-header">
-   <a class="logo" href="/" aria-label="Demand Journeys home"><img src={wordmark + "-228.webp"} srcset={wordmark + "-228.webp 1x, " + wordmark + "-456.webp 2x"} alt="Demand Journeys" width="228" height="28" /></a>
-   <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false">Menu</button>
-   <nav id="main-navigation" aria-label="Main navigation">
-    <a href="/profile/" aria-current={current === "profile" ? "page" : undefined}>Profile</a>
-    <a href="/selected-work/" aria-current={current === "selected-work" ? "page" : undefined}>Selected Portfolio</a>
-    <a href="/hospitality-presentations/" aria-current={current === "hospitality-presentations" ? "page" : undefined}>Knowledge Base</a>
-    <a href="/interactive-tools/" aria-current={current === "interactive-tools" ? "page" : undefined}>Interactive Tools</a>
-    <div class="services-nav-group" role="group" aria-label="Services">
-    <a href="/ai-search/" aria-current={current === "ai-search" ? "page" : undefined}>AEO/GEO</a>
-    <a href="/services/growth-marketing/" aria-current={current === "growth-marketing" ? "page" : undefined}>Growth Marketing</a>
-    <a href="/services/platforms-analytics/" aria-current={current === "platforms-analytics" ? "page" : undefined}>Platforms &amp; Analytics</a>
-    </div>
-   </nav>
-   <a class="header-cta" href={home ? "#enquiry" : "/#enquiry"}>Enquire <span aria-hidden="true">↗</span></a>
-  </header>
-
+<header class="site-header">
+ <a class="logo" href="/" aria-label="Demand Journeys home"><img src={wordmark + "-228.webp"} srcset={wordmark + "-228.webp 1x, " + wordmark + "-456.webp 2x"} alt="Demand Journeys" width="228" height="28" /></a>
+ <button class="menu-toggle" type="button" aria-controls="main-navigation" aria-expanded="false">Menu</button>
+ <nav id="main-navigation" aria-label="Main navigation">
+  <a href="/profile/" aria-current={current === "profile" ? "page" : undefined}>Profile</a>
+  <a href="/selected-work/" aria-current={current === "selected-work" ? "page" : undefined}>Selected Portfolio</a>
+  <a href="/websites/" aria-current={current === "websites" ? "page" : undefined}>Websites</a>
+  <a href="/hospitality-presentations/" aria-current={current === "hospitality-presentations" ? "page" : undefined}>Knowledge Base</a>
+  <a href="/interactive-tools/" aria-current={current === "interactive-tools" ? "page" : undefined}>Interactive Tools</a>
+  <div class="services-nav-group" role="group" aria-label="Services">
+   <a href="/ai-search/" aria-current={current === "ai-search" ? "page" : undefined}>AEO/GEO</a>
+   <a href="/services/growth-marketing/" aria-current={current === "growth-marketing" ? "page" : undefined}>Growth Marketing</a>
+   <a href="/services/platforms-analytics/" aria-current={current === "platforms-analytics" ? "page" : undefined}>Platforms &amp; Analytics</a>
+  </div>
+ </nav>
+ <a class="header-cta" href={home ? "#enquiry" : "/#enquiry"}>Enquire <span aria-hidden="true">↗</span></a>
+</header>

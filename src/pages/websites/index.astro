@@ -1,0 +1,137 @@
+---
+import SiteLayout from '../../layouts/SiteLayout.astro';
+const title = 'Websites | Travel Homepage Concepts & Digital Experiences | Demand Journeys';
+const description = 'A visual collection of original travel and hospitality website concepts by Demand Journeys. Explore two immersive, interactive homepage directions.';
+---
+<SiteLayout title={title} description={description} current="websites" bodyClass="interior websites-index">
+ <div class="websites-page">
+  <section class="websites-intro">
+   <div class="websites-kicker"><span>Digital experiences</span><i></i><span>Selected concepts / 2026</span></div>
+   <div class="websites-intro-grid">
+    <div>
+     <h1>Good journeys<br/><em>start before</em><br/>you leave.</h1>
+    </div>
+    <div class="websites-intro-side">
+     <p>Websites should do more than show a destination. They should make someone feel the pull of going there.</p>
+     <span class="websites-index-mark">01—02 <b>TRAVEL / HOSPITALITY</b></span>
+    </div>
+   </div>
+   <div class="websites-orbit-art" aria-hidden="true">
+    <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+    <div class="orbit-core"><span>DJ</span></div>
+    <span class="orbit-caption orbit-caption-one">IMAGINE</span><span class="orbit-caption orbit-caption-two">EXPLORE</span>
+   </div>
+   <a class="websites-scroll" href="#concepts"><span>SCROLL TO EXPLORE</span><i>↓</i></a>
+  </section>
+
+  <section class="websites-work" id="concepts" aria-labelledby="websites-work-title">
+   <div class="websites-section-head">
+    <div><span class="websites-eyebrow">The showcase / 01—02</span><h2 id="websites-work-title">Two ways to see<br/><em>the world.</em></h2></div>
+    <p>Two original homepage concepts. Different moods, different audiences, the same belief: the experience begins on screen.</p>
+   </div>
+
+   <div class="websites-project-grid">
+    <article class="website-project project-solstice">
+     <a class="website-project-visual" href="/websites/solstice/" aria-label="Explore Solstice Journeys website concept">
+      <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1800&q=88" alt="Colourful coastal village and Mediterranean sea" loading="lazy"/>
+      <div class="project-visual-shade"></div>
+      <span class="project-window-label">01 / COASTAL EDITION</span>
+      <div class="project-visual-type"><span>SOLSTICE</span><strong>Find your<br/><em>somewhere.</em></strong><small>CURATED COASTAL JOURNEYS</small></div>
+      <div class="project-visual-float"><img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=500&q=82" alt="" loading="lazy"/><span>AMALFI COAST<br/><b>40°37' N · 14°36' E</b></span></div>
+      <span class="project-open">↗</span>
+     </a>
+     <div class="website-project-info">
+      <div><span class="websites-eyebrow">The slow-luxury escape</span><h3>Solstice Journeys</h3><p>Sun-washed coastlines, considered stays and the art of travelling beautifully.</p></div>
+      <a href="/websites/solstice/" aria-label="Open Solstice Journeys concept">Explore <span>↗</span></a>
+     </div>
+     <div class="website-project-meta"><span>EDITORIAL / WARM / IMMERSIVE</span><span>HOMEPAGE CONCEPT 01</span></div>
+    </article>
+
+    <article class="website-project project-afterglow">
+     <a class="website-project-visual" href="/websites/afterglow/" aria-label="Explore Afterglow Atlas website concept">
+      <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1800&q=88" alt="Dramatic mountain landscape beneath a twilight sky" loading="lazy"/>
+      <div class="project-visual-shade"></div>
+      <span class="project-window-label">02 / NIGHT ATLAS</span>
+      <div class="project-visual-type"><span>AFTERGLOW / ATLAS</span><strong>Beyond the<br/><em>last light.</em></strong><small>EXPERIENCES OFF THE MAP</small></div>
+      <div class="project-visual-float"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=500&q=82" alt="" loading="lazy"/><span>JAPAN / ALPINE ROUTE<br/><b>35°41' N · 139°41' E</b></span></div>
+      <span class="project-open">↗</span>
+     </a>
+     <div class="website-project-info">
+      <div><span class="websites-eyebrow">The considered expedition</span><h3>Afterglow Atlas</h3><p>Rare landscapes, slow expeditions and journeys that stay with you.</p></div>
+      <a href="/websites/afterglow/" aria-label="Open Afterglow Atlas concept">Explore <span>↗</span></a>
+     </div>
+     <div class="website-project-meta"><span>CINEMATIC / DARK / EXPLORATORY</span><span>HOMEPAGE CONCEPT 02</span></div>
+    </article>
+   </div>
+  </section>
+
+  <section class="websites-note">
+   <span class="websites-note-index">A NOTE ON THE WORK</span>
+   <p>These are independent design explorations created to demonstrate how travel brands can turn visual storytelling into a more distinctive digital experience. They are concepts, not live client properties.</p>
+   <a href="/#enquiry">Build a better journey <span>↗</span></a>
+  </section>
+ </div>
+</SiteLayout>
+
+<style>
+.websites-index{--wj-ink:#172a25;--wj-muted:#65716a;--wj-line:#d9dfd8;--wj-paper:#f4f4ef;--wj-green:#315b4b}
+.websites-page{width:min(1320px,calc(100% - clamp(40px,8vw,112px)));margin:0 auto;padding:30px 0 100px;color:var(--wj-ink)}
+.websites-intro{position:relative;min-height:680px;padding:40px 0 70px;overflow:hidden;border-bottom:1px solid var(--wj-line)}
+.websites-kicker,.websites-eyebrow,.websites-note-index{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;font-weight:750;color:#738078}
+.websites-kicker{display:flex;align-items:center;gap:13px}
+.websites-kicker i{width:4px;height:4px;border-radius:50%;background:#9a7854}
+.websites-intro-grid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:50px;align-items:end;margin-top:78px}
+.websites-intro h1{font:500 clamp(4rem,9.2vw,8.4rem)/.88 Outfit,Arial,sans-serif;letter-spacing:-.075em;margin:0;text-wrap:balance}
+.websites-intro h1 em,.websites-section-head h2 em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.08em}
+.websites-intro-side{position:relative;z-index:3;padding:0 0 12px}
+.websites-intro-side p{font-size:1.08rem;line-height:1.65;max-width:29ch;margin:0 0 34px;color:#53635a}
+.websites-index-mark{display:flex;align-items:center;gap:14px;font:600 .85rem Outfit,Arial,sans-serif}
+.websites-index-mark b{font:700 .62rem Inter,Arial,sans-serif;letter-spacing:.13em;color:#879189}
+.websites-orbit-art{position:absolute;right:9%;top:52px;width:460px;height:460px;opacity:.6;pointer-events:none}
+.websites-orbit-art .orbit{position:absolute;inset:0;border:1px solid #b6c5ba;border-radius:50%;transform:rotate(-29deg) scaleY(.42)}
+.websites-orbit-art .orbit-a{animation:wj-orbit 24s linear infinite}
+.websites-orbit-art .orbit-b{inset:44px;transform:rotate(44deg) scaleY(.75);border-color:#d4c4ae;animation:wj-orbit-reverse 30s linear infinite}
+.websites-orbit-art .orbit-c{inset:105px;transform:rotate(12deg) scaleY(.45);border-style:dashed;animation:wj-orbit 32s linear infinite}
+.websites-orbit-art .orbit-core{position:absolute;left:50%;top:50%;width:150px;height:150px;transform:translate(-50%,-50%);display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 32% 27%,#fff 0,#d4e2d7 14%,#91ab9b 46%,#315b4b 100%);box-shadow:inset -17px -18px 30px #183e31a8,0 25px 70px #315b4b28;color:#fff;font:600 2rem Outfit,Arial,sans-serif;animation:wj-float 7s ease-in-out infinite}
+.websites-orbit-art .orbit-caption{position:absolute;font:700 .55rem Inter,Arial,sans-serif;letter-spacing:.18em;color:#6d8978}
+.websites-orbit-art .orbit-caption-one{top:36px;right:38px}.websites-orbit-art .orbit-caption-two{bottom:60px;left:28px}
+.websites-scroll{position:absolute;left:0;bottom:27px;display:flex;align-items:center;gap:16px;text-decoration:none!important;color:#6c776f;font:700 .63rem Inter,Arial,sans-serif;letter-spacing:.16em}
+.websites-scroll i{font-style:normal;font-size:1rem}
+.websites-work{padding:100px 0 96px}
+.websites-section-head{display:flex;align-items:end;justify-content:space-between;gap:32px;margin-bottom:42px}
+.websites-section-head h2{font:500 clamp(3rem,6vw,5.1rem)/.95 Outfit,Arial,sans-serif;letter-spacing:-.065em;margin:16px 0 0}
+.websites-section-head>p{max-width:330px;color:#65716a;line-height:1.65;margin:0 0 5px}
+.websites-project-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.website-project{min-width:0}
+.website-project-visual{position:relative;display:block;overflow:hidden;aspect-ratio:1.2/1;background:#24362f;color:white!important;text-decoration:none!important;isolation:isolate;border-radius:4px}
+.website-project-visual>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.website-project-visual:hover>img{transform:scale(1.055)}
+.project-visual-shade{position:absolute;inset:0;background:linear-gradient(90deg,#081c17a6 0%,#081c1738 58%,#081c170d 100%),linear-gradient(0deg,#091a1778,transparent 55%)}
+.project-window-label{position:absolute;top:24px;left:26px;font:700 .61rem Inter,Arial,sans-serif;letter-spacing:.17em}
+.project-visual-type{position:absolute;left:8%;top:26%;display:flex;flex-direction:column;gap:15px}
+.project-visual-type>span{font:700 .68rem Inter,Arial,sans-serif;letter-spacing:.24em}
+.project-visual-type strong{font:500 clamp(2.6rem,4.2vw,4.6rem)/.94 Georgia,serif;letter-spacing:-.06em}
+.project-visual-type strong em{font-weight:400}
+.project-visual-type small{font:700 .57rem Inter,Arial,sans-serif;letter-spacing:.18em}
+.project-visual-float{position:absolute;right:6%;bottom:8%;width:39%;padding:8px;background:#fff;color:#1b2d27;box-shadow:0 16px 45px #081a1780;transform:perspective(800px) rotateY(-13deg) rotateX(7deg);transition:transform .5s ease}
+.project-visual-float img{display:block;width:100%;aspect-ratio:1.55;object-fit:cover}
+.project-visual-float span{display:block;padding:11px 7px 7px;font:700 .55rem Inter,Arial,sans-serif;letter-spacing:.12em}
+.project-visual-float b{display:block;font-size:.48rem;color:#77837a;margin-top:5px;letter-spacing:.1em}
+.website-project-visual:hover .project-visual-float{transform:perspective(800px) rotateY(-4deg) rotateX(2deg) translateY(-6px)}
+.project-open{position:absolute;right:25px;top:20px;width:34px;height:34px;border:1px solid #ffffff8c;border-radius:50%;display:grid;place-items:center;font-size:1rem}
+.website-project-info{display:flex;align-items:end;justify-content:space-between;gap:24px;padding:24px 2px 17px;border-bottom:1px solid var(--wj-line)}
+.website-project-info h3{font:500 clamp(1.6rem,2.7vw,2.25rem)/1.1 Outfit,Arial,sans-serif;letter-spacing:-.04em;margin:7px 0}
+.website-project-info p{max-width:43ch;color:#65716a;line-height:1.55;font-size:.91rem;margin:0}
+.website-project-info>a{flex:none;display:inline-flex;gap:20px;align-items:center;font-size:.84rem;font-weight:700;text-decoration:none!important;color:#315b4b;padding:10px 0}
+.website-project-info>a span{font-size:1rem}
+.website-project-meta{display:flex;justify-content:space-between;gap:12px;padding-top:12px;color:#89948c;font:700 .57rem Inter,Arial,sans-serif;letter-spacing:.13em}
+.websites-note{display:grid;grid-template-columns:170px 1fr 210px;gap:35px;align-items:center;padding:30px 0;border-top:1px solid var(--wj-line);border-bottom:1px solid var(--wj-line)}
+.websites-note p{max-width:750px;font-size:.97rem;line-height:1.65;color:#58675e;margin:0}
+.websites-note>a{display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:.82rem;font-weight:700;color:#315b4b;text-decoration:none!important}
+@keyframes wj-orbit{to{transform:rotate(331deg) scaleY(.42)}}
+@keyframes wj-orbit-reverse{to{transform:rotate(-316deg) scaleY(.75)}}
+@keyframes wj-float{0%,100%{translate:0 0}50%{translate:0 -12px}}
+@media(max-width:850px){.websites-intro-grid{grid-template-columns:1fr 240px;gap:18px}.websites-orbit-art{right:-4%;top:80px;transform:scale(.82)}.websites-section-head{align-items:start;flex-direction:column}.websites-note{grid-template-columns:1fr;gap:12px}.websites-note>a{max-width:230px}}
+@media(max-width:650px){.websites-page{width:calc(100% - 36px);padding-top:20px}.websites-intro{min-height:620px;padding-top:24px}.websites-intro-grid{grid-template-columns:1fr;margin-top:74px}.websites-intro h1{font-size:clamp(3.5rem,17vw,5.5rem)}.websites-intro-side{max-width:310px;margin-top:20px}.websites-intro-side p{font-size:.95rem;margin-bottom:16px}.websites-orbit-art{width:350px;height:350px;top:90px;right:-170px;opacity:.45}.websites-work{padding:74px 0}.websites-section-head h2{font-size:3.35rem}.websites-project-grid{grid-template-columns:1fr;gap:40px}.website-project-visual{aspect-ratio:1.04/1}.project-visual-type{top:30%;left:7%}.project-visual-type strong{font-size:3.2rem}.project-visual-float{width:36%;right:5%;bottom:7%}.project-window-label{left:18px;top:18px}.project-open{right:17px;top:14px}.website-project-info{align-items:start;flex-direction:column;gap:10px}.websites-note{padding:25px 0}}
+@media(prefers-reduced-motion:reduce){.websites-index *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
