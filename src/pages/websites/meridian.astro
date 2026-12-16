@@ -1,0 +1,109 @@
+---
+const t = 'Meridian — The World, Within Reach | 3D Travel Website Concept';
+const d = 'An interactive 3D globe homepage concept for a private travel atlas: drag, tilt and fly to a destination.';
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>{t}</title><meta name="description" content={d}/><meta name="theme-color" content="#050b17"/>
+<meta property="og:type" content="website"/><meta property="og:title" content={t}/><meta property="og:description" content={d}/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet"/>
+<style is:global>
+:root{--bg:#050b17;--ink:#eaf0ff;--mut:#8d9bbd;--gold:#e8c382;--glass:#0d1730c9;--line:#ffffff20;--serif:'Cormorant Garamond',Georgia,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(120% 90% at 60% 30%,#0e1d44 0,#050b17 60%);color:var(--ink);font-family:Outfit,Arial,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:0;cursor:grab;touch-action:pan-y}#gl:active{cursor:grabbing}
+main{position:relative;z-index:2;pointer-events:none}.back,.top a,.chip,.go,.btn{pointer-events:auto}
+.back{position:fixed;z-index:40;left:16px;bottom:16px;padding:11px 14px;background:#0d1730e8;border:1px solid var(--line);color:#dfe7ff;font-size:9px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;backdrop-filter:blur(12px);border-radius:99px}
+.top{position:fixed;z-index:30;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:24px clamp(20px,5vw,72px);pointer-events:none}.top>*{pointer-events:auto}
+.brand{font-weight:600;letter-spacing:.3em;font-size:13px}.brand small{display:block;font-size:8px;letter-spacing:.34em;color:var(--gold);margin:5px 0 0;font-weight:500}
+.top nav{display:flex;gap:30px;align-items:center;font-size:12px;letter-spacing:.08em;color:#cfd8f3}.cta{border:1px solid var(--gold);color:var(--gold);padding:11px 18px;border-radius:99px;transition:.3s}.cta:hover{background:var(--gold);color:#101828}
+.hero{position:relative;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr) 340px;align-items:center;gap:40px;padding:110px clamp(20px,6vw,96px) 150px}
+.copy{position:relative;max-width:680px;text-shadow:0 1px 15px #050b17a8}
+.kick{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);display:flex;gap:12px;align-items:center}.kick:before{content:'';width:30px;height:1px;background:var(--gold)}
+h1{font:400 clamp(3.6rem,8.4vw,7.8rem)/.92 var(--serif);letter-spacing:-.03em;margin:22px 0}h1 em{color:var(--gold);font-weight:400}
+.copy p{max-width:420px;color:#b6c2e2;line-height:1.75;font-size:15px;margin:0 0 32px}
+.act{display:flex;gap:26px;align-items:center;flex-wrap:wrap}.btn{display:inline-block;background:var(--gold);color:#121a2c;padding:16px 24px;border-radius:99px;font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;transition:.3s;box-shadow:0 12px 40px #e8c38238}.btn:hover{transform:translateY(-3px)}
+.hint{font-size:11px;letter-spacing:.14em;color:var(--mut);text-transform:uppercase}
+.card{align-self:end;max-width:360px;background:var(--glass);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 30px 80px #0008;transition:opacity .35s,transform .35s;opacity:0;transform:translateY(10px);pointer-events:auto;margin-bottom:20px}
+.card.on{opacity:1;transform:none}.card .n{font:italic 400 15px var(--serif);color:var(--gold)}.card h2{font:500 2rem/1 var(--serif);margin:10px 0 6px}.card .c{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}.card p{color:#c3cdea;line-height:1.65;font-size:14px;margin:18px 0}
+.card dl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 20px;padding:16px 0;border-block:1px solid var(--line)}.card dt{font-size:9px;letter-spacing:.2em;color:var(--mut)}.card dd{margin:5px 0 0;font-size:14px}
+.card .go{display:flex;justify-content:space-between;font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--gold)}
+.rail{position:absolute;left:clamp(20px,6vw,96px);right:clamp(20px,6vw,96px);bottom:34px;display:flex;gap:10px;overflow-x:auto;scrollbar-width:none}.rail::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:#0b1328b8;backdrop-filter:blur(10px);color:#cfd8f3;padding:11px 16px;border-radius:99px;font:500 12px Outfit,Arial,sans-serif;cursor:pointer;transition:.3s}.chip.on,.chip:hover{border-color:var(--gold);color:var(--gold);background:#1a2340}
+.feat{position:relative;padding:130px clamp(20px,6vw,96px) 110px;background:linear-gradient(180deg,#050b1700,#050b17 16%)}
+.feat h2{font:400 clamp(2.6rem,5vw,4.6rem)/1 var(--serif);margin:16px 0 56px;max-width:700px}.feat h2 em{color:var(--gold)}
+.tcs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;perspective:1100px}
+.tc{position:relative;background:linear-gradient(145deg,#142046d9,#0a1226d9);border:1px solid var(--line);border-radius:22px;padding:34px;min-height:270px;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s ease-out;transform-style:preserve-3d}
+.tc b{display:block;font:italic 400 3.4rem var(--serif);color:var(--gold);transform:translateZ(50px)}.tc h3{font:500 1.5rem var(--serif);margin:42px 0 10px;transform:translateZ(30px)}.tc p{color:#aab6d6;line-height:1.7;font-size:14px;margin:0;transform:translateZ(18px)}
+footer{position:relative;display:flex;justify-content:space-between;gap:20px;padding:26px clamp(20px,6vw,96px);background:#030710;color:var(--mut);font-size:10px;letter-spacing:.16em;text-transform:uppercase}footer a{color:var(--gold)}
+.nogl #gl{display:none}.nogl{background:radial-gradient(120% 90% at 60% 30%,#0e1d44 0,#050b17 60%)}
+@media(max-width:900px){.hero{grid-template-columns:1fr;align-content:center;gap:28px;padding-bottom:130px}.top nav a:not(.cta){display:none}.tcs{grid-template-columns:1fr}h1{font-size:clamp(3.4rem,15vw,5.2rem)}.copy p{text-shadow:0 1px 12px #050b17}.card{max-width:100%;font-size:14px}}
+@media(max-width:600px){.top{padding:18px 20px}.top nav{gap:8px}.brand{font-size:11px}.top nav .cta{font-size:10px;padding:10px 12px}.hero{min-height:100svh;padding:100px 20px 145px;gap:24px}.copy p{font-size:14px}.card{padding:20px;margin-bottom:0}.rail{left:20px;right:20px;bottom:22px}.feat{padding:95px 20px 75px}.tc{min-height:220px;padding:25px}footer{padding:22px 20px;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.chip,.tc,.card{transition:none}.tc{transform:none!important}}
+</style>
+</head>
+<body>
+<a class="back" href="/websites/">← Websites / Portfolio</a>
+<canvas id="gl" aria-label="Interactive 3D globe of featured destinations"></canvas>
+<header class="top"><a class="brand" href="/websites/meridian/">MERIDIAN<small>PRIVATE ATLAS</small></a><nav><a href="#top">Destinations</a><a href="#why">Journeys</a><a href="#why">Concierge</a><a class="cta" href="/#enquiry">Plan a trip</a></nav></header>
+<main id="top">
+<section class="hero">
+ <div class="copy"><span class="kick">Curated journeys · Seven continents</span><h1>The world,<br/><em>within reach.</em></h1><p>A private atlas of places worth the journey. Turn the globe, choose a destination, and watch your route unfold from home.</p><div class="act"><a class="btn" href="#why">Begin your journey</a><span class="hint">Drag the globe ↗</span></div></div>
+ <aside class="card on" id="card" aria-live="polite"><span class="n" id="cn">01 / 07</span><h2 id="ch">Kyoto</h2><span class="c" id="cc">Japan</span><p id="cp">Temples in the mist, ryokans after dark and a city that rewards slow mornings.</p><dl><div><dt>DURATION</dt><dd id="cd">9 nights</dd></div><div><dt>FROM SINGAPORE</dt><dd id="cf">S$6,400</dd></div><div><dt>COORDINATES</dt><dd id="cl">35.0° N, 135.8° E</dd></div><div><dt>ROUTE</dt><dd id="cr">HOME ↗ KYOTO</dd></div></dl><a class="go" href="/#enquiry"><span>PLAN THIS JOURNEY</span><span>↗</span></a></aside>
+ <div class="rail" id="rail" aria-label="Choose a destination"></div>
+</section>
+<section class="feat" id="why"><span class="kick">Why Meridian</span><h2>Travel planning that feels like <em>exploring.</em></h2><div class="tcs"><article class="tc"><b>01</b><h3>A living atlas</h3><p>Every destination is a place you can turn, tilt and fly to, before a single call is made.</p></article><article class="tc"><b>02</b><h3>Routes, not listings</h3><p>Arcs from home show the whole journey: flights, stays and experiences sequenced for you.</p></article><article class="tc"><b>03</b><h3>Concierge on call</h3><p>A human planner behind every itinerary, reachable across time zones and trip stages.</p></article></div></section>
+<footer><span>Meridian · Homepage concept 03</span><span>Independent concept by <a href="/websites/">Demand Journeys</a></span></footer>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script is:inline>
+(function(){
+var D=[
+['Kyoto','Japan',35.01,135.77,'Temples in the mist, ryokans after dark and a city that rewards slow mornings.','9 nights','S$6,400'],
+['Santorini','Greece',36.39,25.46,'Caldera sunsets, whitewashed terraces and a private sailing day between volcanic islands.','7 nights','S$7,200'],
+['Marrakech','Morocco',31.63,-7.99,'A riad behind the medina walls, rooftop dinners and the Atlas Mountains at your door.','6 nights','S$4,900'],
+['Cape Town','South Africa',-33.92,18.42,'Table Mountain at dawn, Winelands lunches and a safari a short flight away.','10 nights','S$8,600'],
+['Queenstown','New Zealand',-45.03,168.66,'Fjord helicopter flights, alpine lodges and long tables of southern wine.','8 nights','S$9,300'],
+['Reykjavik','Iceland',64.15,-21.94,'Geothermal lagoons, glacier walks and a night sky built for the northern lights.','6 nights','S$7,800'],
+['Cusco','Peru',-13.53,-71.97,'The Sacred Valley by private train, sunrise at Machu Picchu and quiet Andean hospitality.','9 nights','S$8,100']
+];
+var $=function(i){return document.getElementById(i)},cur=0,rail=$('rail'),card=$('card');
+D.forEach(function(d,i){var b=document.createElement('button');b.className='chip';b.textContent=d[0];b.onclick=function(){sel(i)};rail.appendChild(b)});
+var tcs=document.querySelectorAll('.tc');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.25});
+tcs.forEach(function(c,i){c.style.transitionDelay=i*.12+'s';io.observe(c);c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*14+'deg');c.style.setProperty('--rx',-((e.clientY-r.top)/r.height-.5)*14+'deg')});c.addEventListener('pointerleave',function(){c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')})});
+function fmt(a,o){return Math.abs(a).toFixed(1)+'° '+(a<0?'S':'N')+' '+Math.abs(o).toFixed(1)+'° '+(o<0?'W':'E')}
+function fill(i){var d=D[i];$('cn').textContent='0'+(i+1)+' / 0'+D.length;$('ch').textContent=d[0];$('cc').textContent=d[1];$('cp').textContent=d[4];$('cd').textContent=d[5];$('cf').textContent=d[6];$('cl').textContent=fmt(d[2],d[3]);$('cr').textContent='HOME ↗ '+d[0].toUpperCase();Array.from(rail.children).forEach(function(b,k){b.classList.toggle('on',k===i)})}
+window.sel=function(i){cur=i;card.classList.remove('on');setTimeout(function(){fill(i);card.classList.add('on')},120);if(markers[i]){target.copy(markers[i].position).multiplyScalar(2.4).normalize().multiplyScalar(5)}};
+var canvas=$('gl'),ok=false,renderer,scene,camera,globe,target=new THREE.Vector3(0,.22,1).normalize(),markers=[];
+try{
+renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));scene=new THREE.Scene();camera=new THREE.PerspectiveCamera(42,1,.1,200);camera.position.set(0,.7,10);
+var group=new THREE.Group();scene.add(group);
+var earthMat=new THREE.MeshPhongMaterial({color:0xb4c6ff,shininess:10});
+new THREE.TextureLoader().load('https://cdn.jsdelivr.net/npm/three-globe/example/img/earth-night.jpg',function(tx){earthMat.map=tx;earthMat.color.set(0xffffff);earthMat.needsUpdate=true});
+globe=new THREE.Mesh(new THREE.SphereGeometry(2,96,96),earthMat);group.add(globe);
+var wire=new THREE.Mesh(new THREE.SphereGeometry(2.006,36,18),new THREE.MeshBasicMaterial({color:0x6f8fff,wireframe:true,transparent:true,opacity:.08}));group.add(wire);
+var halo=new THREE.Mesh(new THREE.SphereGeometry(2.38,64,64),new THREE.MeshBasicMaterial({color:0x8bb9f5,transparent:true,opacity:.07,side:THREE.BackSide}));group.add(halo);
+scene.add(new THREE.HemisphereLight(0xffffff,0x44485a,.85));var sun=new THREE.DirectionalLight(0xffd9b0,.95);sun.position.set(-4,5,7);scene.add(sun);
+function ll(lat,lon,r){var p=(90-lat)*Math.PI/180,q=(lon+180)*Math.PI/180;return new THREE.Vector3(-r*Math.sin(p)*Math.cos(q),r*Math.cos(p),r*Math.sin(p)*Math.sin(q))}
+markers=D.map(function(d,i){var p=ll(d[2],d[3],2.01),m=new THREE.Mesh(new THREE.SphereGeometry(.045,16,16),new THREE.MeshBasicMaterial({color:0xe8c382}));m.position.copy(p);group.add(m);var ring=new THREE.Mesh(new THREE.RingGeometry(.05,.064,40),new THREE.MeshBasicMaterial({color:0xe8c382,transparent:true,side:THREE.DoubleSide,depthWrite:false}));ring.position.copy(p);ring.lookAt(p.clone().multiplyScalar(2));group.add(ring);return{m:m,r:ring,position:p.clone(),dir:p.clone().normalize()}});
+var arcs=markers.map(function(o){var mid=new THREE.Vector3(0,0,0).add(o.position).multiplyScalar(.5).normalize().multiplyScalar(2.8+o.position.distanceTo(new THREE.Vector3(0,0,0))*.25),curve=new THREE.QuadraticBezierCurve3(new THREE.Vector3(0,0,2.01),mid,o.position),pts=curve.getPoints(80),line=new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),new THREE.LineBasicMaterial({color:0x6f8fff,transparent:true,opacity:.18}));group.add(line);return{curve:curve,line:line,p:0}});
+var starGeo=new THREE.BufferGeometry(),starPos=new Float32Array(1800);for(var j=0;j<1800;j+=3){var u=Math.random()*.9+.1,a=Math.random()*6.283,r=Math.sqrt(1-u*u)*18;starPos[j]=r*Math.cos(a);starPos[j+1]=u*18;starPos[j+2]=r*Math.sin(a)*18}starGeo.setAttribute('position',new THREE.BufferAttribute(starPos,3));scene.add(new THREE.Points(starGeo,new THREE.PointsMaterial({color:0x9fb4ff,size:.035,transparent:true,opacity:.75})));
+var focus=new THREE.Vector3(0,0,0),drag=false,lx=0,ly=0,mx=0,my=0,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+canvas.addEventListener('pointerdown',function(e){drag=true;lx=e.clientX;ly=e.clientY;canvas.setPointerCapture(e.pointerId)});
+canvas.addEventListener('pointerup',function(){drag=false});canvas.addEventListener('pointercancel',function(){drag=false});
+canvas.addEventListener('pointermove',function(e){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;if(!drag)return;var dx=e.clientX-lx,dy=e.clientY-ly;lx=e.clientX;ly=e.clientY;group.rotation.y+=dx*.006;group.rotation.x+=dy*.006});
+canvas.addEventListener('click',function(e){if(drag)return;var best=-1,bd=1600;markers.forEach(function(o,i){var v=o.position.clone().applyQuaternion(group.quaternion);if(v.z<0)return;var x=(v.x+1)/2*innerWidth-e.clientX,y=(1-v.y)/2*innerHeight-e.clientY,d=x*x+y*y;if(d<bd){bd=d;best=i}});if(best>-1)sel(best)});
+function rs(){var w=innerWidth,h=innerHeight,mb=w<900;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();group.scale.setScalar(mb ? 0.78 : 0.95);group.position.set(mb ? 0 : 0.7,mb ? -0.25 : 0,0)}rs();addEventListener('resize',rs);
+var clk=new THREE.Clock();
+(function loop(){requestAnimationFrame(loop);var t=clk.getElapsedTime();if(!drag&&!rm)group.rotation.y+=.0014;camera.position.x+=(mx*.5-camera.position.x)*.04;camera.position.y+=(-my*.4-camera.position.y)*.04;camera.lookAt(0,0,0);markers.forEach(function(o,i){var s=1+((t*.9+i*.3)%1)*(i===cur?2.6:1.4);o.r.scale.setScalar(s);o.r.material.opacity=(1-((t*.9+i*.3)%1))*(i===cur ? 0.95 : 0.45);o.m.scale.setScalar(i===cur?1.5:1)});arcs.forEach(function(a,i){a.p=Math.min(1,a.p+.018);a.line.geometry.setDrawRange(0,Math.floor(a.p*81))});renderer.render(scene,camera)})();
+ok=true;
+}catch(err){console.warn(err)}
+if(!ok)document.body.classList.add('nogl');
+})();
+</script>
+</body>
+</html>

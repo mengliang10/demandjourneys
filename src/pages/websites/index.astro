@@ -1,7 +1,7 @@
 ---
 import SiteLayout from '../../layouts/SiteLayout.astro';
 const title = 'Websites | Travel Homepage Concepts & Digital Experiences | Demand Journeys';
-const description = 'A visual collection of original travel and hospitality website concepts by Demand Journeys. Explore two immersive, interactive homepage directions.';
+const description = 'A visual collection of original travel and hospitality website concepts by Demand Journeys. Explore four immersive homepage directions, including two interactive WebGL 3D experiences.';
 ---
 <SiteLayout title={title} description={description} current="websites" bodyClass="interior websites-index">
  <div class="websites-page">
@@ -13,7 +13,7 @@ const description = 'A visual collection of original travel and hospitality webs
     </div>
     <div class="websites-intro-side">
      <p>Websites should do more than show a destination. They should make someone feel the pull of going there.</p>
-     <span class="websites-index-mark">01—02 <b>TRAVEL / HOSPITALITY</b></span>
+     <span class="websites-index-mark">01—04 <b>TRAVEL / 3D / HOSPITALITY</b></span>
     </div>
    </div>
    <div class="websites-orbit-art" aria-hidden="true">
@@ -26,8 +26,8 @@ const description = 'A visual collection of original travel and hospitality webs
 
   <section class="websites-work" id="concepts" aria-labelledby="websites-work-title">
    <div class="websites-section-head">
-    <div><span class="websites-eyebrow">The showcase / 01—02</span><h2 id="websites-work-title">Two ways to see<br/><em>the world.</em></h2></div>
-    <p>Two original homepage concepts. Different moods, different audiences, the same belief: the experience begins on screen.</p>
+    <div><span class="websites-eyebrow">The showcase / 01—04</span><h2 id="websites-work-title">Four ways to see<br/><em>the world.</em></h2></div>
+    <p>Four original homepage concepts, two of them fully interactive in 3D. Different moods, different audiences, the same belief: the experience begins on screen.</p>
    </div>
 
    <div class="websites-project-grid">
@@ -61,6 +61,25 @@ const description = 'A visual collection of original travel and hospitality webs
       <a href="/websites/afterglow/" aria-label="Open Afterglow Atlas concept">Explore <span>↗</span></a>
      </div>
      <div class="website-project-meta"><span>CINEMATIC / DARK / EXPLORATORY</span><span>HOMEPAGE CONCEPT 02</span></div>
+    </article>
+
+    <article class="website-project project-meridian">
+     <a class="website-project-visual art-meridian" href="/websites/meridian/" aria-label="Explore Meridian 3D globe website concept">
+      <div class="art-globe" aria-hidden="true"></div><div class="project-visual-shade"></div>
+      <span class="project-window-label">03 / 3D GLOBE</span>
+      <div class="project-visual-type"><span>MERIDIAN / ATLAS</span><strong>The world,<br/><em>within reach.</em></strong><small>DRAG · TILT · FLY TO</small></div><span class="project-open">↗</span>
+     </a>
+     <div class="website-project-info"><div><span class="websites-eyebrow">The interactive atlas</span><h3>Meridian</h3><p>A live WebGL globe with flight arcs from home, pulsing destinations and a glass planning card.</p></div><a href="/websites/meridian/" aria-label="Open Meridian concept">Explore <span>↗</span></a></div>
+     <div class="website-project-meta"><span>WEBGL / DARK / INTERACTIVE</span><span>HOMEPAGE CONCEPT 03</span></div>
+    </article>
+    <article class="website-project project-altitude">
+     <a class="website-project-visual art-altitude" href="/websites/altitude/" aria-label="Explore Altitude 3D flight website concept">
+      <div class="art-sun" aria-hidden="true"></div><div class="art-ridge r1" aria-hidden="true"></div><div class="art-ridge r2" aria-hidden="true"></div><div class="art-ridge r3" aria-hidden="true"></div>
+      <span class="project-window-label">04 / 3D FLIGHT</span>
+      <div class="project-visual-type"><span>ALTITUDE</span><strong>Fly over the<br/><em>places you love.</em></strong><small>SCROLL TO TAKE THE CONTROLS</small></div><span class="project-open">↗</span>
+     </a>
+     <div class="website-project-info"><div><span class="websites-eyebrow">The cinematic flight</span><h3>Altitude</h3><p>Scroll to fly through four procedural landscapes as dawn turns to aurora night.</p></div><a href="/websites/altitude/" aria-label="Open Altitude concept">Explore <span>↗</span></a></div>
+     <div class="website-project-meta"><span>WEBGL / SCROLL-DRIVEN / CINEMATIC</span><span>HOMEPAGE CONCEPT 04</span></div>
     </article>
    </div>
   </section>
@@ -134,4 +153,15 @@ const description = 'A visual collection of original travel and hospitality webs
 @media(max-width:850px){.websites-intro-grid{grid-template-columns:1fr 240px;gap:18px}.websites-orbit-art{right:-4%;top:80px;transform:scale(.82)}.websites-section-head{align-items:start;flex-direction:column}.websites-note{grid-template-columns:1fr;gap:12px}.websites-note>a{max-width:230px}}
 @media(max-width:650px){.websites-page{width:calc(100% - 36px);padding-top:20px}.websites-intro{min-height:620px;padding-top:24px}.websites-intro-grid{grid-template-columns:1fr;margin-top:74px}.websites-intro h1{font-size:clamp(3.5rem,17vw,5.5rem)}.websites-intro-side{max-width:310px;margin-top:20px}.websites-intro-side p{font-size:.95rem;margin-bottom:16px}.websites-orbit-art{width:350px;height:350px;top:90px;right:-170px;opacity:.45}.websites-work{padding:74px 0}.websites-section-head h2{font-size:3.35rem}.websites-project-grid{grid-template-columns:1fr;gap:40px}.website-project-visual{aspect-ratio:1.04/1}.project-visual-type{top:30%;left:7%}.project-visual-type strong{font-size:3.2rem}.project-visual-float{width:36%;right:5%;bottom:7%}.project-window-label{left:18px;top:18px}.project-open{right:17px;top:14px}.website-project-info{align-items:start;flex-direction:column;gap:10px}.websites-note{padding:25px 0}}
 @media(prefers-reduced-motion:reduce){.websites-index *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.art-meridian{background:radial-gradient(120% 90% at 70% 30%,#12255a,#050b17 65%)}
+.art-globe{position:absolute;right:-6%;top:12%;width:62%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 34% 30%,#9db8ff 0,#3a5bc4 22%,#10204f 58%,#050b17 100%);box-shadow:0 0 90px #4a6cff66,inset -24px -20px 50px #02061a;animation:wj-float 7s ease-in-out infinite}
+.art-globe:before,.art-globe:after{content:'';position:absolute;inset:-9%;border:1px solid #e8c38299;border-radius:50%;transform:rotate(-24deg) scaleY(.32)}
+.art-globe:after{inset:-18%;border-color:#6f8fff66;transform:rotate(18deg) scaleY(.4)}
+.art-altitude{background:linear-gradient(180deg,#f4c3a5 0,#e9a58f 45%,#6b3b5e 100%)}
+.art-sun{position:absolute;left:58%;top:16%;width:17%;aspect-ratio:1;border-radius:50%;background:#fff1d6;box-shadow:0 0 70px #fff1d6aa}
+.art-ridge{position:absolute;left:-5%;right:-5%;bottom:0;background:#3a2f55}
+.art-ridge.r1{height:52%;clip-path:polygon(0 70%,14% 38%,26% 62%,42% 20%,58% 58%,72% 30%,86% 56%,100% 36%,100% 100%,0 100%);background:#7a5a78;animation:wj-float 9s ease-in-out infinite}
+.art-ridge.r2{height:40%;clip-path:polygon(0 52%,18% 70%,34% 30%,52% 66%,68% 26%,84% 62%,100% 42%,100% 100%,0 100%);background:#4b3a63}
+.art-ridge.r3{height:26%;clip-path:polygon(0 60%,22% 34%,44% 66%,66% 28%,88% 58%,100% 40%,100% 100%,0 100%);background:#241a3a}
 </style>
