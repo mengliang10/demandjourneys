@@ -91,7 +91,7 @@ var z=zt(p),px=Math.sin(t*.04)*8,py=terrain(px,z,ci)+36+Math.sin(t*.6)*(red?0:2.
 C.position.set(px,py,z);C.lookAt(px,py-2.5,zl);C.rotation.z=0;
 orb.position.set(px+30,28+st*10,z-190);sun.position.set(px-40,50,z-60);stars.position.set(px,0,z);rings.forEach(function(m,k){m.position.set(px,48,z-150-k*15);m.rotation.z=t*.3+k});
 R.render(S,C);
-if(ci!==last){last=ci;$('hn').textContent='0'+(ci+1)+' / 04';$('hc').textContent=CH[ci][0];$('hco').textContent=CH[ci][1]}
+if(ci!==last){last=ci;for(var q=0;q<pos.count;q++){pos.setY(q,terrain(pos.getX(q),pos.getZ(q),ci))}geo.attributes.position.needsUpdate=true;geo.computeVertexNormals();$('hn').textContent='0'+(ci+1)+' / 04';$('hc').textContent=CH[ci][0];$('hco').textContent=CH[ci][1]}
 $('ha').textContent=Math.round((py+2)*160+1800).toLocaleString('en-US');$('hb').style.top=(p*152)+'px';
 })();
 ok=true;
